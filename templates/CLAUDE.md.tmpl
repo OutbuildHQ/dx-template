@@ -1,0 +1,44 @@
+# {{PROJECT_NAME}}
+
+{{PROJECT_DESCRIPTION}}
+
+## Tech Stack
+
+- **Framework**: {{FRAMEWORK}}
+- **Language**: TypeScript
+- **Package Manager**: {{PKG_MGR}}
+- **Node Version**: {{NODE_VERSION}}
+
+## Hard Rules
+
+{{FRAMEWORK_RULES}}
+
+### General
+
+- All new files must be TypeScript (`.ts` or `.tsx`)
+- Use path aliases (`@/`) for imports within `src/`
+- Do not commit `.env` files — use `.env.example` for documentation
+- Run `tsc --noEmit` before pushing (enforced by pre-push hook)
+- Prefer editing existing files over creating new ones
+
+## Design Tokens
+
+<!-- Define your color palette, spacing, typography, radii -->
+
+```css
+/* Add your CSS custom properties or design token values here */
+```
+
+## Environment Variables
+
+```env
+# Copy from .env.example and document each variable
+```
+
+## Commands
+
+| Command | Description |
+|---------|-------------|
+| `{{DEV_CMD}}` | Start development server |
+| `{{BUILD_CMD}}` | Production build |
+| `tsc --noEmit` | Type-check |
